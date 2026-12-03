@@ -73,11 +73,13 @@ The concept: the visitor is watching a security monitor while reading about bein
 
 1. **Elastic section boundaries:** the user explicitly asked for these and tuned them.
    - Normal scrolling inside a section is never interfered with.
+   - A flick's momentum that glides into a divider keeps going with half the give (`coast`), can't pass 60% of the snap distance, and springs back once it stops. Only a deliberate new scroll pulls through. Momentum = a continuous stream of shrinking deltas; equal large steps are mouse notches.
    - When a divider (`.band`) comes into view, mouse-wheel scrolling meets **rubber-band resistance** (moves less the further you pull).
-   - Once **50% of the divider's height** is showing, the page **springs** (ease-out-back, 600 ms) to the top of the next section. Release earlier and it springs back to the end of the current section. Scrolling up works the same way in reverse.
-   - Leftover trackpad momentum is ignored during a spring (`lock`).
+   - Once **50% of the divider's height** is showing, the page **springs** (ease-out-back, 600 ms; under reduced motion, a 220 ms ease-out glide with no overshoot) to the top of the next section. Release earlier and it springs back to the end of the current section. Scrolling up works the same way in reverse.
+   - Leftover trackpad momentum is ignored during a spring (`lock`) and afterwards (`rest`), so the page stays still until the user scrolls again.
+   - Chrome and Safari make the rest of a gesture uncancelable if its first wheel event wasn't handled, so a fast swipe from mid-section scrolls natively. The `scroll` handler catches it (`crossed`): once a native scroll passes a divider's snap point, it hides overflow to kill the glide (`freeze`/`thaw`) and springs to the section on the other side. Jumps bigger than one screen (scrollbar drags, page loads at a #link) are ignored.
    - On touch devices, scrolling stays native; it only springs to the nearest edge when the finger lifts.
-   - Tuning lives in the `wheel` handler: `T` = half the divider height, and the resistance factor `0.3 + 0.7 * max(0.18, 0.55 * (1 - pulled))`.
+   - Tuning lives in the `wheel` handler: `T` = half the divider height, and the resistance factor `0.18 + 0.42 * max(0.18, 0.55 * (1 - pulled))`.
 2. **Navigation:** top menu links and right-side dots glide to their section (ease-in-out, 350–900 ms). The current section's dot stretches and turns green, and hovering a dot shows the section name. A progress bar under the header fills as you scroll.
 3. **Reveal animations:** cards and headings rise in on scroll using CSS `animation-timeline: view()`, only where supported and not under `prefers-reduced-motion`.
 

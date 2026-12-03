@@ -14,9 +14,9 @@ main::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:4;b
 svg[aria-label^="Illustration"]{animation:flick 3s infinite}@keyframes flick{0%,96%,100%{opacity:1}97%{opacity:.4}98%{opacity:1}99%{opacity:.6}}
 a{color:var(--good)}a:hover{color:var(--good-2)}
 .sec{position:relative;box-sizing:border-box;padding:80px 88px 80px 24px}
-.band{display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 16px;min-height:8.5vh;padding:10px 24px;background:var(--dark);text-decoration:none;overflow:hidden}
-.band>*{will-change:transform}@supports (animation-timeline: view()){.band>*{animation:pull linear both;animation-timeline:view();animation-range:cover}}
-@keyframes pull{from{transform:translateY(-10px) scale(.96);opacity:.4}50%{transform:none;opacity:1}to{transform:translateY(10px) scale(.96);opacity:.4}}
+.band{display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 16px;min-height:max(154px,26.6vh);padding:24px;background:var(--dark);text-decoration:none;overflow:hidden}
+.band>*{will-change:transform}@supports (animation-timeline: view()){@media (prefers-reduced-motion: no-preference){.band>*{animation:pull linear both;animation-timeline:view();animation-range:cover}}}
+@keyframes pull{from{transform:translateY(-40px) scaleY(1.35);opacity:.3}50%{transform:none;opacity:1}to{transform:translateY(40px) scaleY(1.35);opacity:.3}}
 .band:hover svg{transform:translateY(4px)}.band svg{transition:transform .2s}
 .wrap{max-width:1080px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:20px}
 .tag{font:600 13px var(--ft);letter-spacing:.12em;text-transform:uppercase}
