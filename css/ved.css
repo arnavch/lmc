@@ -1,0 +1,34 @@
+/* ved's sections: s6 (risk by setting) and s7 (final poll). linked from inside s7 in index.html */
+/* at least one screen tall, or the scroll snapping skips the section */
+.ve-screen{min-height:100%}
+.ve-section-content{gap:32px}
+.ve-section-intro{display:flex;flex-direction:column;gap:14px}
+.ve-text-good{color:var(--good)}
+.ve-text-risk{color:var(--risk)}
+.ve-text-muted{color:var(--muted)}
+.ve-risk-chart{margin:0;display:flex;flex-direction:column;gap:16px;color:var(--muted)}
+.ve-risk-chart-title{font:600 18px var(--fb);color:var(--ink)}
+.ve-bar-row{display:flex;flex-direction:column;gap:6px}
+.ve-bar-label{display:flex;justify-content:space-between;gap:12px;font:500 16px var(--fb);color:var(--ink)}
+.ve-bar-track{height:16px;background:var(--line-2);border-radius:8px}
+.ve-bar-fill{height:100%;border-radius:8px;background:var(--neutral)}
+.ve-bar-fill-risk{background:var(--risk-bar)}
+.ve-bar-police{width:77.6%}
+.ve-bar-transit{width:60.4%}
+.ve-bar-smart-city{width:58.2%}
+.ve-bar-retail{width:45%}
+.ve-score-note{font-size:16px}
+.ve-lesson-card{display:flex;flex-direction:column;gap:8px;color:var(--good)}
+.ve-lesson-card .p{font-size:17px;color:var(--ink)}
+.ve-takeaway{border-top:2px solid var(--muted);padding-top:16px;display:flex;flex-direction:column;gap:8px}
+.ve-final-answer{margin:0;font:clamp(24px,2.6vw,32px)/1.2 var(--fh);color:var(--ink);text-transform:uppercase}
+.ve-final-poll-section{padding:0;display:flex;flex-direction:column}
+.ve-final-poll-heading{padding:48px 88px 16px 24px}
+.ve-final-poll-panel{flex:1;display:flex;flex-direction:column;justify-content:center;padding:24px 88px 24px 24px;background:var(--good)}
+.ve-centered{align-items:center;text-align:center}
+.ve-final-poll-title{margin:0;font:clamp(26px,3vw,36px)/1.15 var(--fh);color:var(--on-good);text-shadow:none}
+.ve-final-poll-question{color:var(--on-good);font-size:clamp(26px,3vw,42px);line-height:1.25;font-weight:500;max-width:980px}
+.ve-hand-raise-note{color:var(--on-good);font-size:clamp(18px,1.8vw,24px)}
+/* looks like the old poll buttons, but it's display only */
+.ve-answer-choices{list-style:none;margin:4px 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.ve-answer-choices li{display:inline-flex;align-items:center;min-height:60px;padding:0 20px;border:2px solid var(--on-good);border-radius:var(--r-btn);color:var(--on-good);font:600 clamp(20px,1.8vw,26px) var(--fb)}

@@ -262,94 +262,56 @@ Face Value</a><span class="live">● LIVE FEED</span>
 <a class="band" href="#s6"><span class="tag" style="color: var(--good-on-dark)">Switching feed</span><span style="font: 700 clamp(20px,2.4vw,26px) var(--fh); color: var(--on-dark)">06 · Risk by setting</span><svg width="22" height="22" viewBox="0 0 16 16" fill="none" style="stroke: var(--good-on-dark)" stroke-width="2" aria-hidden="true"><path d="M8 2v11M3 8l5 5 5-5"/></svg></a>
 
 
-<section id="s6" class="sec" data-x="06">
-<div class="wrap" style="gap: 56px">
-<div style="display: flex; flex-direction: column; gap: 16px">
-<span class="tag" style="color: var(--muted)">06 · Risk by setting</span>
-<h2 class="h" style="font-size: clamp(32px,4.4vw,52px)">Same technology, different risk</h2>
-<p class="p" style="font-size: 19px">Researchers built an Ethical Risk Score that combines three things: privacy risk, bias, and gaps in regulation. Then they scored four uses of surveillance (Thumma et al.).</p>
+<section id="s6" class="sec ve-screen" data-x="06">
+<div class="wrap ve-section-content">
+<div class="ve-section-intro">
+<span class="tag ve-text-muted">06 · Risk by setting</span>
+<h2 class="h">Risk depends on where it's used</h2>
+<p class="p">The same technology carries very different risk depending on where it's used.</p>
 </div>
-<figure class="vf" style="color: var(--muted); margin: 0; display: flex; flex-direction: column; gap: 16px">
-<figcaption style="font: 600 17px var(--fb); color: var(--ink)">Ethical Risk Score by use</figcaption>
-<div style="display: flex; flex-direction: column; gap: 6px">
-<div style="display: flex; justify-content: space-between; font: 500 15px var(--fb)"><span>Facial recognition in policing</span><span style="color: var(--risk)">77.6%</span></div>
-<div style="height: 14px; background: var(--line-2); border-radius: 7px"><div style="height: 14px; width: 77.6%; background: var(--risk-bar); border-radius: 7px"></div></div>
-</div>
-<div style="display: flex; flex-direction: column; gap: 6px">
-<div style="display: flex; justify-content: space-between; font: 500 15px var(--fb)"><span>Biometric transit surveillance</span><span style="color: var(--muted)">60.4%</span></div>
-<div style="height: 14px; background: var(--line-2); border-radius: 7px"><div style="height: 14px; width: 60.4%; background: var(--neutral); border-radius: 7px"></div></div>
-</div>
-<div style="display: flex; flex-direction: column; gap: 6px">
-<div style="display: flex; justify-content: space-between; font: 500 15px var(--fb)"><span>Smart city public monitoring</span><span style="color: var(--muted)">58.2%</span></div>
-<div style="height: 14px; background: var(--line-2); border-radius: 7px"><div style="height: 14px; width: 58.2%; background: var(--neutral); border-radius: 7px"></div></div>
-</div>
-<div style="display: flex; flex-direction: column; gap: 6px">
-<div style="display: flex; justify-content: space-between; font: 500 15px var(--fb)"><span>Retail consumer tracking</span><span style="color: var(--muted)">45.0%</span></div>
-<div style="height: 14px; background: var(--line-2); border-radius: 7px"><div style="height: 14px; width: 45.0%; background: var(--neutral); border-radius: 7px"></div></div>
-</div>
-<span class="cite">Source: Thumma et al.</span>
+<figure class="vf ve-risk-chart">
+<figcaption class="ve-risk-chart-title">Ethical Risk Score by setting</figcaption>
+<div class="ve-bar-row"><div class="ve-bar-label"><span>Police</span><span class="ve-text-risk">77.6%</span></div><div class="ve-bar-track" aria-hidden="true"><div class="ve-bar-fill ve-bar-fill-risk ve-bar-police"></div></div></div>
+<div class="ve-bar-row"><div class="ve-bar-label"><span>Public transit</span><span class="ve-text-muted">60.4%</span></div><div class="ve-bar-track" aria-hidden="true"><div class="ve-bar-fill ve-bar-transit"></div></div></div>
+<div class="ve-bar-row"><div class="ve-bar-label"><span>Smart city monitoring</span><span class="ve-text-muted">58.2%</span></div><div class="ve-bar-track" aria-hidden="true"><div class="ve-bar-fill ve-bar-smart-city"></div></div></div>
+<div class="ve-bar-row"><div class="ve-bar-label"><span>Retail / shops</span><span class="ve-text-muted">45.0%</span></div><div class="ve-bar-track" aria-hidden="true"><div class="ve-bar-fill ve-bar-retail"></div></div></div>
+<p class="p ve-score-note">Each score combines privacy risk, bias and gaps in the law. For police: privacy 85, bias 78, legal gaps 70.</p>
+<span class="cite">Source: Thumma et al., 2025</span>
 </figure>
 <div class="grid">
-<div class="vf" style="color: var(--risk)"><strong>Why policing scores highest</strong><p class="p" style="font-size: 16px">Uncontrolled rollout, biased systems and little transparency in law enforcement.</p><span class="cite">Thumma et al.</span></div>
-<div class="vf" style="color: var(--good)"><strong>Why retail scores lowest</strong><p class="p" style="font-size: 16px">Its risks are real but can be managed with good data practices.</p><span class="cite">Thumma et al.</span></div>
-<div class="vf" style="color: var(--muted)"><strong>No one-size-fits-all</strong><p class="p" style="font-size: 16px">No single ethical approach works for every use. Each setting needs its own rules.</p><span class="cite">Roundtree</span></div>
+<div class="vf ve-lesson-card"><p class="p">Decisions about facial recognition should be transparent and human-centered.</p><span class="cite">Roundtree, 2021</span></div>
+<div class="vf ve-lesson-card"><p class="p">Rules should match the specific use.</p><span class="cite">Thumma et al., 2025</span></div>
 </div>
-<div style="display: flex; flex-direction: column; gap: 14px">
-<h3 style="margin: 0; font: 700 24px var(--fh)">What researchers recommend</h3>
-<div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr))">
-<div class="vf" style="color: var(--good)"><p class="p" style="font-size: 15px">Build ethics into the system's design from the start.</p></div>
-<div class="vf" style="color: var(--good)"><p class="p" style="font-size: 15px">Be open about how data is collected and used.</p></div>
-<div class="vf" style="color: var(--good)"><p class="p" style="font-size: 15px">Train systems on diverse datasets.</p></div>
-<div class="vf" style="color: var(--good)"><p class="p" style="font-size: 15px">Give the public a say in surveillance decisions.</p></div>
-</div>
-<span class="cite">Thumma et al.; Roundtree</span>
-</div>
-<div style="border-top: 2px solid var(--muted); padding-top: 16px"><span class="tag" style="color: var(--muted)">Takeaway</span><p class="p" style="margin-top: 8px; color: var(--ink); font-weight: 500">Where FRT is used matters as much as whether it works. Police use carries the most risk, so it needs the strongest rules.</p></div>
+<div class="ve-takeaway"><span class="tag ve-text-muted">Takeaway</span><p class="ve-final-answer">Use facial recognition sparingly, in specific situations, with strong rules.</p></div>
 </div>
 </section>
 <a class="band" href="#s7"><span class="tag" style="color: var(--good-on-dark)">Switching feed</span><span style="font: 700 clamp(20px,2.4vw,26px) var(--fh); color: var(--on-dark)">07 · Your turn</span><svg width="22" height="22" viewBox="0 0 16 16" fill="none" style="stroke: var(--good-on-dark)" stroke-width="2" aria-hidden="true"><path d="M8 2v11M3 8l5 5 5-5"/></svg></a>
 
 
-<section id="s7" class="sec" data-x="07" style="padding: 0">
-<div style="padding: 72px 88px 56px 24px">
-<div class="wrap" style="gap: 32px">
-<div style="display: flex; flex-direction: column; gap: 16px">
-<span class="tag" style="color: var(--good)">07 · Your turn</span>
-<h2 class="h" style="font-size: clamp(32px,4.4vw,52px)">Weigh it yourself</h2>
-</div>
-<div class="two" style="align-items: stretch">
-<div class="vf" style="color: var(--good); display: flex; flex-direction: column; gap: 10px">
-<span class="tag" style="color: var(--good)">For</span>
-<p class="p" style="font-size: 16px">Could help find suspects and missing people (Mesch and Lam).</p>
-<p class="p" style="font-size: 16px">Could flag threats before crimes happen (Shukri and Fadzil).</p>
-<p class="p" style="font-size: 16px">Better systems can reduce bias (Cook et al.).</p>
-</div>
-<div class="vf" style="color: var(--risk); display: flex; flex-direction: column; gap: 10px">
-<span class="tag" style="color: var(--risk)">Against</span>
-<p class="p" style="font-size: 16px">Benefits are mostly unproven (Roundtree).</p>
-<p class="p" style="font-size: 16px">Less accurate for darker skin (Cook et al.).</p>
-<p class="p" style="font-size: 16px">Chills protest and free movement (Murray).</p>
-<p class="p" style="font-size: 16px">Police use is the riskiest setting (Thumma et al.).</p>
+<section id="s7" class="sec ve-screen ve-final-poll-section" data-x="07">
+<link rel="stylesheet" href="css/ved.css">
+<div class="ve-final-poll-heading">
+<div class="wrap">
+<span class="tag ve-text-good">07 · Your turn</span>
+<h2 class="h">Has your answer changed?</h2>
 </div>
 </div>
+<div class="ve-final-poll-panel">
+<div class="wrap ve-centered">
+<h3 class="ve-final-poll-title">Now that you've seen both sides…</h3>
+<p class="p ve-final-poll-question">Do the safety benefits of FRT justify using it in public spaces?</p>
+<ul class="ve-answer-choices" aria-label="Answer choices">
+<li>Strongly agree</li>
+<li>Agree</li>
+<li>Unsure</li>
+<li>Disagree</li>
+<li>Strongly disagree</li>
+</ul>
+<p class="cite ve-hand-raise-note">Raise your hand for your answer.</p>
 </div>
 </div>
-<div style="background: var(--good); padding: 72px 88px 80px 24px">
-<div class="wrap" style="align-items: center; text-align: center">
-<h3 style="margin: 0; font: 700 clamp(26px,3vw,36px) var(--fh); color: var(--on-good)">Now that you've seen both sides…</h3>
-<p class="p" style="color: var(--on-good)">Do the safety benefits of FRT justify using it in public spaces?</p>
-<div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center">
-<button class="btn opt ondark" data-poll="after" data-choice="strongly_agree" aria-pressed="false">Strongly agree</button>
-<button class="btn opt ondark" data-poll="after" data-choice="agree" aria-pressed="false">Agree</button>
-<button class="btn opt ondark" data-poll="after" data-choice="unsure" aria-pressed="false">Unsure</button>
-<button class="btn opt ondark" data-poll="after" data-choice="disagree" aria-pressed="false">Disagree</button>
-<button class="btn opt ondark" data-poll="after" data-choice="strongly_disagree" aria-pressed="false">Strongly disagree</button>
-</div>
-<span id="compare" style="font: 600 18px var(--fb); color: var(--on-good)" hidden></span>
-<div id="results" class="results" hidden><div class="res-col"><span class="tag">Everyone, before</span><div id="res-before"></div></div><div class="res-col"><span class="tag">Everyone, after</span><div id="res-after"></div></div></div>
-<span id="results-note" class="cite" style="color: var(--on-good)">Vote to see how everyone else answered.</span>
-</div>
-</div>
+<!-- app.js still looks for these ids from the old results chart, so they stay here, hidden -->
+<div hidden><span id="compare"></span><div id="results"><div id="res-before"></div><div id="res-after"></div></div><span id="results-note"></span></div>
 </section>
 <a class="band" href="#s8"><span class="tag" style="color: var(--good-on-dark)">Switching feed</span><span style="font: 700 clamp(20px,2.4vw,26px) var(--fh); color: var(--on-dark)">08 · Sources</span><svg width="22" height="22" viewBox="0 0 16 16" fill="none" style="stroke: var(--good-on-dark)" stroke-width="2" aria-hidden="true"><path d="M8 2v11M3 8l5 5 5-5"/></svg></a>
 
@@ -357,20 +319,18 @@ Face Value</a><span class="live">● LIVE FEED</span>
 <footer id="s8" class="sec" data-x="08" style="background: var(--dark)">
 <div class="wrap" style="gap: 40px">
 <div style="display: flex; flex-direction: column; gap: 12px">
-<span class="tag" style="color: var(--good-on-dark)">08 · Sources and about</span>
-<h2 class="h" style="color: var(--on-dark)">How we made this</h2>
-<p class="p" style="color: var(--on-dark-2)">This site is adapted from our LMC 3403 literature review by [TEAM NAMES]. It was built with plain HTML, CSS and JavaScript and is hosted on GitHub Pages. The charts are drawn in HTML and CSS, and poll answers are stored in Supabase.</p>
+<span class="tag" style="color: var(--good-on-dark)">08 · Sources</span>
+<h2 class="h" style="color: var(--on-dark)">Works Cited</h2>
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px">
-<span class="tag" style="color: var(--on-dark-2)">Works cited</span>
-<p style="margin: 0; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">Cook, Cynthia M., et al. "Demographic Effects in Facial Recognition and Their Dependence on Image Acquisition." <em>IEEE Transactions on Biometrics, Behavior, and Identity Science</em>, 2019.</p>
-<p style="margin: 0; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">González, Natalia Menéndez, et al. "Face the Facts." <em>Computer Law and Security Review</em>, 2026.</p>
-<p style="margin: 0; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">Lai, Xiaojun, and Pei-Luen Patrick Rau. "Has Facial Recognition Technology Been Misused?" <em>Computers in Human Behavior</em>, 2021.</p>
-<p style="margin: 0; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">Mesch, Gustavo, and Inbal Lam. "Public Perceptions about the Police's Use of Facial Recognition Technologies." <em>AI &amp; Society</em>, 2025.</p>
-<p style="margin: 0; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">Murray, Daragh. "Facial Recognition and the End of Human Rights as We Know Them?" <em>Netherlands Quarterly of Human Rights</em>, 2024.</p>
-<p style="margin: 0; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">Roundtree, A. K. "Ethics and Facial Recognition Technology: An Integrative Review." <em>WSAI</em>, IEEE, 2021.</p>
-<p style="margin: 0; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">Shukri, Ahmad Asnawi Ahmad, and Lokman Mohd Fadzil. "Evil and Fear Detection Using Facial Recognition Algorithms for Crime Prevention." <em>International Journal of Electrical and Electronics Engineering</em>, 2024.</p>
-<p style="margin: 0; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">Thumma, C., et al. "Ethical Considerations in AI-Driven Surveillance Systems." <em>CINS</em>, IEEE, 2025.</p>
+<p style="margin: 0; padding-left: 2em; text-indent: -2em; overflow-wrap: anywhere; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">Cook, Cynthia M., et al. "Demographic Effects in Facial Recognition and Their Dependence on Image Acquisition: An Evaluation of Eleven Commercial Systems." <em>IEEE Transactions on Biometrics, Behavior, and Identity Science</em>, vol. 1, no. 1, 2019, pp. 32-41. <a href="https://doi.org/10.1109/TBIOM.2019.2897801" style="color: var(--good-on-dark)">https://doi.org/10.1109/TBIOM.2019.2897801</a>.</p>
+<p style="margin: 0; padding-left: 2em; text-indent: -2em; overflow-wrap: anywhere; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">González, Natalia Menéndez, et al. "'Face the Facts': Examining the Use of Facial Recognition Technology by News Outlets through Human Rights Lenses." <em>Computer Law and Security Review</em>, July 2026, <a href="https://www.sciencedirect.com/science/article/pii/S2212473X26000532" style="color: var(--good-on-dark)">www.sciencedirect.com/science/article/pii/S2212473X26000532</a>. Accessed 7 Oct. 2026.</p>
+<p style="margin: 0; padding-left: 2em; text-indent: -2em; overflow-wrap: anywhere; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">Lai, Xiaojun, and Pei-Luen Patrick Rau. "Has Facial Recognition Technology Been Misused? A Public Perception Model of Facial Recognition Scenarios." <em>Computers in Human Behavior</em>, vol. 124, 2021, article 106894. <a href="https://doi.org/10.1016/j.chb.2021.106894" style="color: var(--good-on-dark)">https://doi.org/10.1016/j.chb.2021.106894</a>.</p>
+<p style="margin: 0; padding-left: 2em; text-indent: -2em; overflow-wrap: anywhere; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">Mesch, Gustavo, and Inbal Lam. "Public Perceptions about the Police's Use of Facial Recognition Technologies." <em>AI and Society</em>, vol. 40, no. 5, 2025, pp. 3869-3879. <a href="https://doi.org/10.1007/s00146-024-02158-w" style="color: var(--good-on-dark)">https://doi.org/10.1007/s00146-024-02158-w</a>.</p>
+<p style="margin: 0; padding-left: 2em; text-indent: -2em; overflow-wrap: anywhere; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">Murray, Daragh. "Facial Recognition and the End of Human Rights as We Know Them?" <em>Netherlands Quarterly of Human Rights</em>, vol. 42, no. 2, 2024, pp. 145-152. <a href="https://doi.org/10.1177/09240519241253061" style="color: var(--good-on-dark)">https://doi.org/10.1177/09240519241253061</a>.</p>
+<p style="margin: 0; padding-left: 2em; text-indent: -2em; overflow-wrap: anywhere; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">Roundtree, A. K. "Ethics and Facial Recognition Technology: An Integrative Review." <em>2021 3rd World Symposium on Artificial Intelligence (WSAI)</em>, IEEE, 2021, pp. 10-19. <a href="https://doi.org/10.1109/WSAI51899.2021.9486382" style="color: var(--good-on-dark)">https://doi.org/10.1109/WSAI51899.2021.9486382</a>.</p>
+<p style="margin: 0; padding-left: 2em; text-indent: -2em; overflow-wrap: anywhere; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">Shukri, Ahmad Asnawi Ahmad, and Lokman Mohd Fadzil. "Evil and Fear Detection Using Facial Recognition Algorithms for Crime Prevention - A Survey." <em>International Journal of Electrical and Electronics Engineering</em>, vol. 11, no. 5, 2024, pp. 85-101. <a href="https://doi.org/10.14445/23488379/IJEEE-V11I5P109" style="color: var(--good-on-dark)">https://doi.org/10.14445/23488379/IJEEE-V11I5P109</a>.</p>
+<p style="margin: 0; padding-left: 2em; text-indent: -2em; overflow-wrap: anywhere; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">Thumma, C., et al. "Ethical Considerations in AI-Driven Surveillance Systems." <em>2025 3rd International Conference on Computational Intelligence and Network Systems (CINS)</em>, IEEE, 2025, pp. 1-6. <a href="https://doi.org/10.1109/CINS67018.2025.11412167" style="color: var(--good-on-dark)">https://doi.org/10.1109/CINS67018.2025.11412167</a>.</p>
 </div>
 <a href="#s1" style="align-self: flex-start; padding: 10px 0; color: var(--good-on-dark); font: 500 14px var(--fb)">Back to the start ↑</a>
 </div>

@@ -12,6 +12,8 @@
   var dots = Array.prototype.slice.call(document.querySelectorAll('.dot[data-sec]'));
   var progress = document.getElementById('progress');
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // set to true to bring back the snap and rubber-band at each divider
+  var useSnapScrolling = false;
 
   /* ---------- 1. Active section + progress ---------- */
   var active = -1;
@@ -88,7 +90,7 @@
   // How much of a scroll gets through: less the further you've pulled (pulled: 0 at the edge, 1 at the snap point).
   function give(pulled) { return 0.18 + 0.42 * Math.max(0.18, 0.55 * (1 - pulled)); }
 
-  scroller.addEventListener('wheel', function (e) {
+  function handleSnapWheel(e) {
     var raw = e.deltaY * (e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? scroller.clientHeight : 1);
     var now = Date.now();
     // Momentum = a continuous stream of shrinking deltas (a trackpad glide after the finger lifts).
@@ -131,7 +133,10 @@
     if (coast && after > 0.6) return;  // momentum alone never reaches the snap point
     if (after >= 1) { spring(down ? z.fwd : z.back); return; }
     scroller.scrollTo({ top: ny, behavior: 'instant' });
-  }, { passive: false });
+  }
+  if (useSnapScrolling) {
+    scroller.addEventListener('wheel', handleSnapWheel, { passive: false });
+  }
 
   // Touch: native scrolling, then spring to the nearest edge when the finger lifts.
   scroller.addEventListener('touchstart', function () {
@@ -175,11 +180,11 @@
   }
 
   scroller.addEventListener('scroll', function () {
-    if (!springing && !touching) {
+    if (useSnapScrolling && !springing && !touching) {
       var target = crossed(lastTop, scroller.scrollTop);
       if (target !== null) { freeze(); spring(target); lastTop = scroller.scrollTop; updateActive(); return; }
     }
-    if (!springing) {
+    if (useSnapScrolling && !springing) {
       if (scroller.scrollTop !== lastTop) dirDown = scroller.scrollTop > lastTop;
       clearTimeout(settleTimer);
       settleTimer = setTimeout(settle, 160);
