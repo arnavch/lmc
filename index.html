@@ -54,14 +54,29 @@ Face Value</a><span class="live">● LIVE FEED</span>
 <div id="poll" class="vf" style="color: var(--good); display: flex; flex-direction: column; gap: 14px">
 <span class="tag" style="color: var(--good)">Before you start</span>
 <span style="font: 600 20px var(--fb); color: var(--ink)">Do the safety benefits of FRT justify using it in public spaces?</span>
-<div style="display: flex; flex-wrap: wrap; gap: 10px">
-<button class="btn opt" data-poll="before" data-choice="strongly_agree" aria-pressed="false">Strongly agree</button>
-<button class="btn opt" data-poll="before" data-choice="agree" aria-pressed="false">Agree</button>
-<button class="btn opt" data-poll="before" data-choice="unsure" aria-pressed="false">Unsure</button>
-<button class="btn opt" data-poll="before" data-choice="disagree" aria-pressed="false">Disagree</button>
-<button class="btn opt" data-poll="before" data-choice="strongly_disagree" aria-pressed="false">Strongly disagree</button>
+<div id="ak-poll-options" style="display: flex; flex-wrap: wrap; gap: 10px">
+    <button type="button" class="btn opt" aria-pressed="false">Strongly agree</button>
+    <button type="button" class="btn opt" aria-pressed="false">Agree</button>
+    <button type="button" class="btn opt" aria-pressed="false">Unsure</button>
+    <button type="button" class="btn opt" aria-pressed="false">Disagree</button>
+    <button type="button" class="btn opt" aria-pressed="false">Strongly disagree</button>
 </div>
-<span id="first-saved" class="cite" style="color: var(--body)" hidden></span>
+<script>
+    document.querySelectorAll("#ak-poll-options button").forEach(button => {
+        button.addEventListener("click", () => {
+            document.querySelectorAll("#ak-poll-options button").forEach(option => {
+                option.setAttribute("aria-pressed", "false");
+                option.style.background = "";
+                option.style.color = "";
+            });
+
+            button.setAttribute("aria-pressed", "true");
+            button.style.background = "var(--good)";
+            button.style.color = "var(--on-accent)";
+        });
+    });
+</script>
+<span id="first-saved" style="display: none !important;" hidden></span>
 </div>
 <div style="display: flex; flex-direction: column; gap: 16px">
 <h2 class="h" style="font-size: 30px">What you'll find here</h2>
