@@ -38,9 +38,8 @@ Face Value</a><span class="live">● LIVE FEED</span>
 <div style="display: flex; flex-direction: column; gap: 20px">
 <span class="tag" style="color: var(--good)">A student guide to facial recognition</span>
 <h1 style="margin: 0; font: 700 clamp(36px,5vw,58px)/1.05 var(--fh); color: var(--ink)">Your face may already be in a database. Is the safety worth it?</h1>
-<p class="p">Facial recognition technology (FRT) matches faces from cameras against stored photos. Police use it in airports, stadiums and streets, often without telling the public. This site walks through what the research says, both for and against.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 12px">
-<a href="#poll" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: var(--r-btn); background: var(--good); color: var(--on-accent); text-decoration: none; font: 600 15px var(--fb)">Take the 10-second poll</a>
+<p class="p">Imagine walking through campus, an airport, or just casually walking down the street. Facial recognition technology (FRT) can identify you by comparing your face against stored images without you even realizing. While this technology could improve public safety, it also raises concerns about accuracy, privacy, and individual rights.</p><div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#poll" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: var(--r-btn); background: var(--good); color: var(--on-accent); text-decoration: none; font: 600 15px var(--fb)">Take the Before-You-Read poll</a>
 <a href="#s2" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: var(--r-btn); border: 1px solid var(--line); background: var(--surface); color: var(--ink); text-decoration: none; font: 500 15px var(--fb)">Start reading</a>
 </div>
 </div>
@@ -79,6 +78,10 @@ Face Value</a><span class="live">● LIVE FEED</span>
 <span class="tag" style="color: var(--muted)">Our question</span>
 <p style="margin: 10px 0 0; font: 600 24px/1.4 var(--fh); color: var(--ink)">To what extent do the safety benefits of facial recognition technology justify its use in public spaces?</p>
 </div>
+<div class="vf" style="color: var(--good)">
+    <span class="tag" style="color: var(--good)">Our Stance</span>
+    <p class="p" style="margin-top: 10px; max-width: none;">Although facial recognition offers potential security benefits, current evidence does not justify its widespread use in public spaces given its accuracy, privacy, and ethical limitations.</p>
+</div>
 </div>
 </div>
 </section>
@@ -92,33 +95,105 @@ Face Value</a><span class="live">● LIVE FEED</span>
 <h2 class="h" style="font-size: clamp(32px,4.4vw,52px)">Why police want it</h2>
 <p class="p" style="font-size: 19px">FRT promises to find suspects and missing people far faster than officers scanning hours of footage. Most of the public sees that promise.</p>
 </div>
+
 <div style="display: flex; flex-direction: column; gap: 16px">
-<h3 style="margin: 0; font: 700 24px var(--fh)">How it works</h3>
+    <h3 style="margin: 0; font: 700 24px var(--fh)">How it works</h3>
 <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(190px, 1fr))">
-<div class="vf" style="color: var(--good)"><span style="font: 700 28px var(--fh); color: var(--good)">1</span><p class="p" style="font-size: 15px">A camera captures an image or video.</p></div>
-<div class="vf" style="color: var(--good)"><span style="font: 700 28px var(--fh); color: var(--good)">2</span><p class="p" style="font-size: 15px">Software finds every face in it.</p></div>
-<div class="vf" style="color: var(--good)"><span style="font: 700 28px var(--fh); color: var(--good)">3</span><p class="p" style="font-size: 15px">Each face becomes a biometric template.</p></div>
-<div class="vf" style="color: var(--good)"><span style="font: 700 28px var(--fh); color: var(--good)">4</span><p class="p" style="font-size: 15px">The template is checked against a database of known faces.</p></div>
+
+    <div class="vf" style="color: var(--good); display: flex; flex-direction: column; gap: 12px">
+        <span class="tag">01</span>
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14.5 4h-5L7 7H3v13h18V7h-4z"/>
+            <circle cx="12" cy="13" r="4"/>
+        </svg>
+        <strong>Capture</strong>
+        <p class="p" style="font-size: 15px">A camera captures an image or video.</p>
+    </div>
+
+    <div class="vf" style="color: var(--good); display: flex; flex-direction: column; gap: 12px">
+        <span class="tag">02</span>
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 8V3h5M16 3h5v5M21 16v5h-5M8 21H3v-5"/>
+            <path d="M9 10h.01M15 10h.01M12 11v3M9 16q3 3 6 0"/>
+        </svg>
+        <strong>Detect</strong>
+        <p class="p" style="font-size: 15px">Software locates faces in the image.</p>
+    </div>
+
+    <div class="vf" style="color: var(--good); display: flex; flex-direction: column; gap: 12px">
+        <span class="tag">03</span>
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <ellipse cx="12" cy="12" rx="8" ry="10"/>
+            <path d="M7 9l10 0-5 5-5-5M7 9l2 9h6l2-9M12 14v7M12 2v12"/>
+            <circle cx="7" cy="9" r="1"/>
+            <circle cx="17" cy="9" r="1"/>
+            <circle cx="12" cy="14" r="1"/>
+        </svg>
+        <strong>Extract</strong>
+        <p class="p" style="font-size: 15px">Facial features become a biometric template.</p>
+    </div>
+
+    <div class="vf" style="color: var(--good); display: flex; flex-direction: column; gap: 12px">
+        <span class="tag">04</span>
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <ellipse cx="12" cy="5" rx="9" ry="3"/>
+            <path d="M3 5v14a9 3 0 0 0 18 0V5"/>
+            <path d="M3 12a9 3 0 0 0 18 0"/>
+        </svg>
+        <strong>Match</strong>
+        <p class="p" style="font-size: 15px">The template is compared against a database of known faces.</p>
+    </div>
+
 </div>
 <span class="cite">Murray</span>
 </div>
-<div class="two">
-<div style="display: flex; flex-direction: column; gap: 14px">
-<h3 style="margin: 0; font: 700 24px var(--fh)">Stopping crime before it happens?</h3>
-<p class="p">Some researchers go further than matching names. They study software that reads eye movements, muscle contractions and micro-expressions for signs of fear or harmful intent, so police could spot threats before a crime occurs (Shukri and Fadzil).</p>
-<p class="p">The same researchers admit the limits: there is no dataset showing diverse people making these expressions, and poor lighting and image quality hurt accuracy.</p>
-</div>
 <div style="display: flex; flex-direction: column; gap: 16px">
-<div class="vf" style="color: var(--good)"><div style="font: 700 52px var(--fh); color: var(--good)">74.7%</div><p class="p" style="font-size: 16px">of U.S. adults expect FRT to help solve crimes</p><span class="cite">Mesch and Lam</span></div>
-<div class="vf" style="color: var(--good)"><div style="font: 700 52px var(--fh); color: var(--good)">79.5%</div><p class="p" style="font-size: 16px">expect it to help find missing people</p><span class="cite">Mesch and Lam</span></div>
+    <h3 style="margin: 0; font: 700 24px var(--fh)">Public expectations and adoption</h3>
+
+    <div class="grid">
+        <div class="vf" style="color: var(--good)">
+            <div style="font: 700 52px var(--fh); color: var(--good)">74.7%</div>
+            <p class="p" style="font-size: 16px">of U.S. adults expect FRT to help solve crimes</p>
+            <span class="cite">Mesch and Lam</span>
+        </div>
+
+        <div class="vf" style="color: var(--good)">
+            <div style="font: 700 52px var(--fh); color: var(--good)">79.5%</div>
+            <p class="p" style="font-size: 16px">expect it to help find missing people</p>
+            <span class="cite">Mesch and Lam</span>
+        </div>
+
+        <div class="vf" style="color: var(--good)">
+            <div style="font: 700 52px var(--fh); color: var(--good)">18/24</div>
+            <p class="p" style="font-size: 16px">surveyed U.S. federal agencies used FRT in fiscal year 2020</p>
+            <span class="cite">U.S. Government Accountability Office</span>
+        </div>
+    </div>
 </div>
+
+<div style="display: flex; flex-direction: column; gap: 16px">
+    <h3 style="margin: 0; font: 700 24px var(--fh)">Stopping crime before it happens?</h3>
+
+    <div class="two" style="align-items: stretch">
+        <div class="vf" style="color: var(--good)">
+            <span class="tag">The potential</span>
+            <p class="p" style="margin-top: 8px">Some researchers study software that reads eye movements, muscle contractions and micro-expressions for signs of fear or harmful intent, allowing police to potentially spot threats before a crime can even occur.</p>
+        </div>
+
+        <div class="vf" style="color: var(--risk)">
+            <span class="tag">The limitations</span>
+            <p class="p" style="margin-top: 8px">Limited training data, inconsistent lighting and poor image quality reduce accuracy and reliability. Detecting fear does not always necessarily mean detecting criminal intent.</p>
+        </div>
+    </div>
+
+    <span class="cite">Shukri and Fadzil</span>
 </div>
 <div class="vf" style="color: var(--risk); background: var(--risk-tint)">
 <span class="tag" style="color: var(--risk)">The catch</span>
-<p style="margin: 10px 0 6px; font: 600 22px/1.4 var(--fh); color: var(--ink)">A review of 54 articles found that claims about FRT's benefits were mostly anecdotal, not proven.</p>
+<p style="margin: 10px 0 6px; font: 600 22px/1.4 var(--fh); color: var(--ink)">A review of 54 articles found that claims about FRT's benefits were mostly anecdotal rather than being supported by evidence and studies.</p>
 <span class="cite">Roundtree</span>
 </div>
-<div style="border-top: 2px solid var(--good); padding-top: 16px"><span class="tag" style="color: var(--good)">Takeaway</span><p class="p" style="margin-top: 8px; color: var(--ink); font-weight: 500">The benefits are real in theory and widely expected, but the evidence that FRT actually delivers them is thin.</p></div>
+<div style="border-top: 2px solid var(--good); padding-top: 16px; "><span class="tag" style="color: var(--good)">Takeaway</span><p class="p" style="margin-top: 8px; color: var(--ink); font-weight: 500; max-width: none;">The benefits are real in theory and widely expected, but the evidence that FRT actually delivers them is thin and therefore the real-world effectiveness is still largely unknown.</p></div>
 </div>
 </section>
 <a class="band" href="#s3"><span class="tag" style="color: var(--good-on-dark)">Switching feed</span><span style="font: 700 clamp(20px,2.4vw,26px) var(--fh); color: var(--on-dark)">03 · Accuracy</span><svg width="22" height="22" viewBox="0 0 16 16" fill="none" style="stroke: var(--good-on-dark)" stroke-width="2" aria-hidden="true"><path d="M8 2v11M3 8l5 5 5-5"/></svg></a>
@@ -331,6 +406,7 @@ Face Value</a><span class="live">● LIVE FEED</span>
 <p style="margin: 0; padding-left: 2em; text-indent: -2em; overflow-wrap: anywhere; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">Roundtree, A. K. "Ethics and Facial Recognition Technology: An Integrative Review." <em>2021 3rd World Symposium on Artificial Intelligence (WSAI)</em>, IEEE, 2021, pp. 10-19. <a href="https://doi.org/10.1109/WSAI51899.2021.9486382" style="color: var(--good-on-dark)">https://doi.org/10.1109/WSAI51899.2021.9486382</a>.</p>
 <p style="margin: 0; padding-left: 2em; text-indent: -2em; overflow-wrap: anywhere; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">Shukri, Ahmad Asnawi Ahmad, and Lokman Mohd Fadzil. "Evil and Fear Detection Using Facial Recognition Algorithms for Crime Prevention - A Survey." <em>International Journal of Electrical and Electronics Engineering</em>, vol. 11, no. 5, 2024, pp. 85-101. <a href="https://doi.org/10.14445/23488379/IJEEE-V11I5P109" style="color: var(--good-on-dark)">https://doi.org/10.14445/23488379/IJEEE-V11I5P109</a>.</p>
 <p style="margin: 0; padding-left: 2em; text-indent: -2em; overflow-wrap: anywhere; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">Thumma, C., et al. "Ethical Considerations in AI-Driven Surveillance Systems." <em>2025 3rd International Conference on Computational Intelligence and Network Systems (CINS)</em>, IEEE, 2025, pp. 1-6. <a href="https://doi.org/10.1109/CINS67018.2025.11412167" style="color: var(--good-on-dark)">https://doi.org/10.1109/CINS67018.2025.11412167</a>.</p>
+<p style="margin: 0; padding-left: 2em; text-indent: -2em; overflow-wrap: anywhere; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">U.S. Government Accountability Office. <em>Facial Recognition Technology: Current and Planned Uses by Federal Agencies.</em> GAO-21-526, 24 Aug. 2021. <a href="https://www.gao.gov/products/gao-21-526" style="color: var(--good-on-dark)">https://www.gao.gov/products/gao-21-526</a>.</p>
 </div>
 <a href="#s1" style="align-self: flex-start; padding: 10px 0; color: var(--good-on-dark); font: 500 14px var(--fb)">Back to the start ↑</a>
 </div>
