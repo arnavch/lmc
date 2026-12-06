@@ -9,6 +9,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="section3.css">
+<link rel="stylesheet" href="section4.css">
 </head>
 <body>
 <div style="height: 100vh; display: flex; flex-direction: column; background: var(--bg); color: var(--ink); font-family: var(--fb)">
@@ -216,81 +218,179 @@ Face Value</a><span class="live">● LIVE FEED</span>
 <a class="band" href="#s3"><span class="tag" style="color: var(--good-on-dark)">Switching feed</span><span style="font: 700 clamp(20px,2.4vw,26px) var(--fh); color: var(--on-dark)">03 · Accuracy</span><svg width="22" height="22" viewBox="0 0 16 16" fill="none" style="stroke: var(--good-on-dark)" stroke-width="2" aria-hidden="true"><path d="M8 2v11M3 8l5 5 5-5"/></svg></a>
 
 
-<section id="s3" class="sec" data-x="03" style="background: var(--surface)">
-<div class="wrap" style="gap: 56px">
-<div style="display: flex; flex-direction: column; gap: 16px">
-<span class="tag" style="color: var(--risk)">03 · The risks: accuracy</span>
-<h2 class="h" style="font-size: clamp(32px,4.4vw,52px)">It doesn't see everyone equally</h2>
-<p class="p" style="font-size: 19px">A safety tool is only as good as its accuracy, and FRT's accuracy depends on who is in front of the camera.</p>
-</div>
-<div class="two" style="align-items: flex-start">
-<div style="display: flex; flex-direction: column; gap: 14px">
-<h3 style="margin: 0; font: 700 24px var(--fh)">The test</h3>
-<p class="p">In a 2018 Department of Homeland Security test, researchers ran 363 volunteers through 11 commercial face recognition systems (Cook et al.).</p>
-<p class="p">Skin tone, gender, age and even eyewear all changed how well faces were matched. Skin tone mattered most: people with darker skin got lower match scores and took longer to process. Skin tone predicted these gaps better than self-reported race.</p>
-</div>
-<div class="vf" style="color: var(--risk); background: var(--bg); display: flex; flex-direction: column; gap: 12px">
-<span class="tag" style="color: var(--risk)">What affected match scores</span>
-<div style="display: flex; justify-content: space-between; font: 500 15px var(--fb)"><span>Skin tone</span><span style="color: var(--risk)">Largest effect</span></div>
-<div style="display: flex; justify-content: space-between; font: 500 15px var(--fb)"><span>Gender</span><span style="color: var(--muted)">Affected</span></div>
-<div style="display: flex; justify-content: space-between; font: 500 15px var(--fb)"><span>Age</span><span style="color: var(--muted)">Affected</span></div>
-<div style="display: flex; justify-content: space-between; font: 500 15px var(--fb)"><span>Eyewear</span><span style="color: var(--muted)">Affected</span></div>
-<span class="cite">Cook et al.</span>
-</div>
-</div>
-<div style="display: flex; flex-direction: column; gap: 16px">
-<h3 style="margin: 0; font: 700 24px var(--fh)">Why it happens</h3>
-<div class="grid">
-<div class="vf" style="color: var(--risk); background: var(--bg)"><strong>The camera</strong><p class="p" style="font-size: 16px">Systems with more motion blur, pose variation and lower contrast showed the biggest gaps.</p><span class="cite">Cook et al.</span></div>
-<div class="vf" style="color: var(--risk); background: var(--bg)"><strong>The data</strong><p class="p" style="font-size: 16px">Training data often lacks diverse faces, and inconsistent lighting lowers accuracy.</p><span class="cite">Shukri and Fadzil</span></div>
-<div class="vf" style="color: var(--good); background: var(--bg)"><strong>The good news</strong><p class="p" style="font-size: 16px">The most accurate system tested nearly closed the skin-tone gap. Better equipment helps.</p><span class="cite">Cook et al.</span></div>
-</div>
-</div>
-<div class="two">
-<div class="vf" style="color: var(--risk); background: var(--risk-tint)"><div style="font: 700 52px var(--fh); color: var(--risk)">78%</div><p class="p" style="font-size: 16px">bias risk score for police FRT, the highest of the four uses studied</p><span class="cite">Thumma et al.</span></div>
-<div style="display: flex; flex-direction: column; gap: 12px">
-<h3 style="margin: 0; font: 700 24px var(--fh)">When it gets it wrong</h3>
-<p class="p">When news outlets share an FRT match that turns out to be wrong, the innocent person can face harassment, violence or retaliation for a crime they didn't commit (González et al.).</p>
-</div>
-</div>
-<div style="border-top: 2px solid var(--risk); padding-top: 16px"><span class="tag" style="color: var(--risk)">Takeaway</span><p class="p" style="margin-top: 8px; color: var(--ink); font-weight: 500">FRT's errors are not spread evenly. People with darker skin are more likely to be misidentified, especially in messy real-world conditions like public spaces.</p></div>
+<!-- ===== ARNAV: START (s3 Accuracy) ===== -->
+<section id="s3" class="sec acc" data-x="03" data-presenter="arnav">
+<div class="wrap" style="gap: 40px">
+
+  <header class="acc-head">
+    <span class="tag" style="color: var(--risk)">03 · The risks: accuracy · Presented by Arnav</span>
+    <h2 class="h">It doesn't see everyone equally</h2>
+    <p class="p">In a 2018 Department of Homeland Security test, 363 volunteers walked through 11 commercial face-scanning systems. Skin tone changed the results more than any other factor (Cook et al.).</p>
+  </header>
+
+  <!-- 1. Scan readout -->
+  <div class="acc-readout" role="group" aria-label="Darkest versus lightest skin in the study">
+    <div class="acc-readout-bar"><span class="acc-rec">● REC</span><span>SCAN READOUT · DARKEST VS. LIGHTEST SKIN</span></div>
+    <div class="acc-stats">
+      <div class="acc-stat">
+        <span class="acc-num">−10<small>%</small></span>
+        <span class="acc-lbl">match score against an older photo of the same person</span>
+      </div>
+      <div class="acc-stat">
+        <span class="acc-num">−6<small>%</small></span>
+        <span class="acc-lbl">match score against a photo taken the same day</span>
+      </div>
+      <div class="acc-stat">
+        <span class="acc-num">+20<small>%</small></span>
+        <span class="acc-lbl">longer to finish a scan</span>
+      </div>
+    </div>
+    <p class="acc-foot">Change across the full range of skin tones in the study. Gender, age and eyewear also lowered scores, but skin tone had the largest effect. <span class="cite">Source: Cook et al. (2019)</span></p>
+  </div>
+
+  <!-- 2. Scan race (interactive, section3.js) -->
+  <div class="acc-race">
+    <div class="acc-race-head">
+      <h3 class="acc-h3">Watch the difference</h3>
+      <button class="btn acc-run" type="button" id="acc-run">▶ Run the scan</button>
+    </div>
+    <div class="acc-lane">
+      <span class="acc-lane-name">Lightest skin</span>
+      <div class="acc-track"><i id="acc-fill-a"></i></div>
+      <span class="acc-time" id="acc-time-a" aria-live="off">0.0 s</span>
+    </div>
+    <div class="acc-lane">
+      <span class="acc-lane-name">Darkest skin</span>
+      <div class="acc-track"><i id="acc-fill-b" class="risk"></i></div>
+      <span class="acc-time" id="acc-time-b" aria-live="off">0.0 s</span>
+    </div>
+    <p class="acc-foot">About 6.2 seconds on average, and about 20% longer (≈ 7.4 s) for the darkest skin tones in the study. The researchers suggest the cameras took longer to find and focus on darker faces. Same machine, slower and less reliable for some people. <span class="cite">Based on Cook et al. (2019)</span></p>
+  </div>
+
+  <!-- 3. Same algorithm, different cameras -->
+  <div class="acc-cams-wrap">
+    <h3 class="acc-h3">Same software. Different camera.</h3>
+    <p class="p">Every system used the same matching algorithm. Only the camera and how it took the photo changed.</p>
+    <div class="acc-cams">
+      <figure class="acc-cam bad">
+        <div class="acc-feed" aria-hidden="true">
+          <span class="acc-cam-id">CAM 07 · WORST SYSTEM</span>
+          <svg viewBox="0 0 120 120"><circle cx="60" cy="44" r="22"/><path d="M20 118c4-26 20-40 40-40s36 14 40 40"/></svg>
+        </div>
+        <figcaption>
+          <span class="acc-cam-num">0.12</span>
+          <span>skin-tone gap in match score. Blurry, tilted, low-contrast photos.</span>
+        </figcaption>
+      </figure>
+      <div class="acc-vs"><span>0.16</span><small>difference in overall match score between these two systems</small></div>
+      <figure class="acc-cam good">
+        <div class="acc-feed" aria-hidden="true">
+          <span class="acc-cam-id">CAM 03 · BEST SYSTEM</span>
+          <svg viewBox="0 0 120 120"><circle cx="60" cy="44" r="22"/><path d="M20 118c4-26 20-40 40-40s36 14 40 40"/></svg>
+        </div>
+        <figcaption>
+          <span class="acc-cam-num good">≈ 0</span>
+          <span>skin-tone gap nearly closed. Sharp, steady, well-lit photos.</span>
+        </figcaption>
+      </figure>
+    </div>
+    <p class="acc-foot">Match scores run from 0 to 1. Better cameras made the system fairer, not just more accurate. <span class="cite">Source: Cook et al. (2019)</span></p>
+  </div>
+
+  <!-- 4. Supporting cards -->
+  <div class="grid">
+    <div class="vf" style="color: var(--risk)"><strong>Lighting and training data</strong><p class="p">Inconsistent lighting and a lack of varied training photos lower accuracy, and public spaces have plenty of both.</p><span class="cite">Shukri and Fadzil</span></div>
+    <div class="vf" style="color: var(--risk)"><div class="acc-mini">78%</div><p class="p">bias risk score for police use of facial recognition, the highest of the four uses studied.</p><span class="cite">Thumma et al.</span></div>
+  </div>
+
+  <div class="takeaway c-risk"><span class="tag c-risk">Takeaway</span><p class="p">The computer isn't equally accurate for everyone, especially in messy real-world conditions like public spaces.</p></div>
 </div>
 </section>
+<!-- ===== ARNAV: END ===== -->
 <a class="band" href="#s4"><span class="tag" style="color: var(--good-on-dark)">Switching feed</span><span style="font: 700 clamp(20px,2.4vw,26px) var(--fh); color: var(--on-dark)">04 · Privacy</span><svg width="22" height="22" viewBox="0 0 16 16" fill="none" style="stroke: var(--good-on-dark)" stroke-width="2" aria-hidden="true"><path d="M8 2v11M3 8l5 5 5-5"/></svg></a>
 
 
-<section id="s4" class="sec" data-x="04">
-<div class="wrap" style="gap: 56px">
-<div style="display: flex; flex-direction: column; gap: 16px">
-<span class="tag" style="color: var(--risk)">04 · The risks: privacy</span>
-<h2 class="h" style="font-size: clamp(32px,4.4vw,52px)">You can change a password. You can't change your face.</h2>
-<p class="p" style="font-size: 19px">Privacy was the main concern across the research on public FRT (Roundtree). Here's why.</p>
-</div>
-<div class="two" style="align-items: flex-start">
-<div style="display: flex; flex-direction: column; gap: 14px">
-<h3 style="margin: 0; font: 700 24px var(--fh)">A city that remembers everyone</h3>
-<p class="p">FRT lets the state identify who was at a place, who they were with, and what they were doing, either live or by searching stored footage. It can look back in time across an entire city at almost no cost (Murray).</p>
-</div>
-<div style="display: flex; flex-direction: column; gap: 14px">
-<h3 style="margin: 0; font: 700 24px var(--fh)">The chilling effect</h3>
-<p class="p">When people know they are watched, they change what they read, where they go, who they meet, and whether or how they join protests. Over time, this pushes society toward the status quo (Murray).</p>
-</div>
-</div>
-<div class="grid">
-<div class="vf" style="color: var(--risk)"><strong>No real consent</strong><p class="p" style="font-size: 16px">Unlike fingerprints, FRT can work in the background without the active consent of the people being watched.</p><span class="cite">Sources in Roundtree's review</span></div>
-<div class="vf" style="color: var(--risk)"><strong>Consent fatigue</strong><p class="p" style="font-size: 16px">Endless terms and conditions mean people can't sort through what they agree to, and opting out can become difficult or impossible.</p><span class="cite">Sources in Roundtree's review</span></div>
-<div class="vf" style="color: var(--risk)"><strong>Your face can't be reset</strong><p class="p" style="font-size: 16px">If facial data is stolen, it can't be changed the way a password can.</p><span class="cite">Sources in Roundtree's review</span></div>
-</div>
-<div class="two">
-<div class="vf" style="color: var(--risk); background: var(--risk-tint)"><div style="font: 700 52px var(--fh); color: var(--risk)">85%</div><p class="p" style="font-size: 16px">privacy risk score for police FRT, its highest-rated risk</p><span class="cite">Thumma et al.</span></div>
-<div style="display: flex; flex-direction: column; gap: 12px">
-<h3 style="margin: 0; font: 700 24px var(--fh)">The law is behind</h3>
-<p class="p">Court cases take years, while the technology is already in use. By the time a judge rules, rolling it back may be hard and the harm may already be done (Murray).</p>
-</div>
-</div>
-<div style="border-top: 2px solid var(--risk); padding-top: 16px"><span class="tag" style="color: var(--risk)">Takeaway</span><p class="p" style="margin-top: 8px; color: var(--ink); font-weight: 500">FRT's biggest cost may not be any single wrong match, but what constant identification does to how people live and speak in public.</p></div>
+<!-- ===== ARNAV: START (s4 Privacy) ===== -->
+<section id="s4" class="sec trip-sec" data-x="04" data-presenter="arnav">
+<div class="wrap" style="gap: 32px">
+
+  <header class="trip-head">
+    <span class="tag" style="color: var(--risk)">04 · The risks: privacy · Presented by Arnav</span>
+    <h2 class="h">You can't opt out of a camera.</h2>
+    <p class="p">Imagine it's 2030. You're flying to another city to watch a football game. Follow your day and count how many times your face gets scanned.</p>
+    <p class="trip-note">A made-up day, built from what the research says is already happening: facial recognition watching us "as we shop, as we travel, and as we go about our business in city centres" (Murray).</p>
+  </header>
+
+  <div class="trip">
+    <!-- Sticky HUD -->
+    <aside class="trip-hud" aria-live="polite">
+      <div class="trip-hud-top"><span class="trip-rec">● REC</span><span id="trip-clock">06:58</span></div>
+      <div class="trip-hud-icon" id="trip-icon" aria-hidden="true"></div>
+      <div class="trip-hud-place" id="trip-place">Leaving home</div>
+      <div class="trip-count"><span id="trip-count">0</span><small>times your face was scanned</small></div>
+      <div class="trip-asked"><span>0</span><small>times anyone asked you</small></div>
+      <ol class="trip-trail" id="trip-trail"></ol>
+    </aside>
+
+    <!-- Steps -->
+    <ol class="trip-steps">
+      <li class="trip-step" data-time="07:02" data-place="Home airport" data-icon="plane" data-scan="1">
+        <span class="trip-time">7:02 AM · Home airport</span>
+        <h3>Security line</h3>
+        <p>You walk up to the gate. A camera matches your face to your ID before you even reach an agent.</p>
+        <span class="trip-stamp">● Face scanned</span>
+      </li>
+      <li class="trip-step" data-time="10:41" data-place="Arrival airport" data-icon="plane" data-scan="1">
+        <span class="trip-time">10:41 AM · Arrival airport</span>
+        <h3>You land</h3>
+        <p>Walking out through the terminal, another set of cameras picks you out of the crowd. Different city, different system, same face.</p>
+        <span class="trip-stamp">● Face scanned</span>
+      </li>
+      <li class="trip-step" data-time="12:15" data-place="Street outside your hotel" data-icon="street" data-scan="1">
+        <span class="trip-time">12:15 PM · Outside your hotel</span>
+        <h3>Checking in</h3>
+        <p>The street camera on the corner logs you walking in with your bag. You never see it.</p>
+        <span class="trip-stamp">● Face scanned</span>
+      </li>
+      <li class="trip-step" data-time="18:30" data-place="Stadium gate" data-icon="stadium" data-scan="1">
+        <span class="trip-time">6:30 PM · Stadium gate</span>
+        <h3>Game time</h3>
+        <p>Your ticket is your face. The gate checks you against a list before it opens.</p>
+        <span class="trip-stamp">● Face scanned</span>
+      </li>
+      <li class="trip-step" data-time="21:50" data-place="Downtown" data-icon="street" data-scan="1">
+        <span class="trip-time">9:50 PM · Downtown</span>
+        <h3>Walking back</h3>
+        <p>Fifty thousand fans pour into the streets. Every camera you pass can tell who was there, who you were with, and where you went next.</p>
+        <span class="trip-stamp">● Face scanned</span>
+      </li>
+      <li class="trip-step chill" data-time="22:05" data-place="A protest, two blocks away" data-icon="crowd" data-scan="0">
+        <span class="trip-time">10:05 PM · Two blocks from the hotel</span>
+        <h3>You take the long way</h3>
+        <p>There's a protest outside city hall about something you care about. You almost join, then think about the cameras, and cross the street instead.</p>
+        <p class="trip-src">This is the <strong>chilling effect</strong>: when people know they're watched, they change where they go and whether they join a protest (Murray).</p>
+        <span class="trip-stamp alt">Changed your plans</span>
+      </li>
+    </ol>
+  </div>
+
+  <!-- Recap -->
+  <div class="trip-recap">
+    <div class="trip-recap-num"><span>5</span><small>scans</small></div>
+    <div class="trip-recap-num"><span>0</span><small>times asked</small></div>
+    <div class="trip-recap-num"><span>1</span><small>protest skipped</small></div>
+  </div>
+
+  <div class="grid">
+    <div class="vf" style="color: var(--risk)"><strong>You never said yes</strong><p class="p">FRT can work in the background without the active consent of the people being watched. Where consent exists, it's buried in terms and conditions nobody can get through.</p><span class="cite">Sources in Roundtree's review</span></div>
+    <div class="vf" style="color: var(--risk)"><strong>It can rewind</strong><p class="p">Stored footage lets the state look back across a whole city to see who was where, and when, at almost no cost.</p><span class="cite">Murray</span></div>
+    <div class="vf" style="color: var(--risk)"><div class="trip-mini">85%</div><p class="p">privacy risk score for police use of FRT, its highest-rated risk. You can change a password. You can't change your face.</p><span class="cite">Thumma et al.; sources in Roundtree's review</span></div>
+  </div>
+
+  <div class="takeaway c-risk"><span class="tag">Takeaway</span><p class="p">In public, you can't say no to facial recognition, and that changes how people live.</p></div>
 </div>
 </section>
+<!-- ===== ARNAV: END ===== -->
 <a class="band" href="#s5"><span class="tag" style="color: var(--good-on-dark)">Switching feed</span><span style="font: 700 clamp(20px,2.4vw,26px) var(--fh); color: var(--on-dark)">05 · Public Trust</span><svg width="22" height="22" viewBox="0 0 16 16" fill="none" style="stroke: var(--good-on-dark)" stroke-width="2" aria-hidden="true"><path d="M8 2v11M3 8l5 5 5-5"/></svg></a>
 
 
@@ -906,5 +1006,7 @@ Face Value</a><span class="live">● LIVE FEED</span>
 </div>
 <script src="config.js"></script>
 <script src="app.js"></script>
+<script src="section3.js"></script>
+<script src="section4.js"></script>
 </body>
 </html>

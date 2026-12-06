@@ -1,0 +1,62 @@
+/* ===== s4 Privacy (Arnav): "A day in 2030" scroll story. Uses :root variables only. The shared .takeaway style is in styles.css. ===== */
+.trip-head{display:flex;flex-direction:column;gap:14px}
+.trip-note{margin:0;font:400 calc(15px*var(--fs))/1.6 var(--fb);color:var(--muted);max-width:640px}
+.trip{display:grid;grid-template-columns:minmax(240px,300px) 1fr;gap:48px;align-items:start}
+
+/* sticky HUD (sticks inside #scroller) */
+.trip-hud{position:sticky;top:24px;background:var(--dark);color:var(--on-dark);padding:18px 20px 20px;display:flex;flex-direction:column;gap:12px;box-shadow:0 0 0 6px var(--line-2)}
+.trip-hud-top{display:flex;justify-content:space-between;font:calc(22px*var(--fs)) var(--ft);letter-spacing:.08em;color:var(--on-dark-2)}
+.trip-rec{color:var(--risk-on-dark);animation:blink 1.4s steps(2) infinite}
+.trip-hud-icon{height:72px;display:flex;align-items:center;justify-content:center;border:1px dashed var(--nav)}
+.trip-hud-icon svg{width:44px;height:44px;stroke:var(--good-on-dark);fill:none;stroke-width:1.8}
+.trip-hud-place{font:calc(24px*var(--fs))/1.1 var(--fh);text-transform:uppercase;letter-spacing:.03em;min-height:2.2em}
+.trip-count,.trip-asked{display:flex;align-items:baseline;gap:10px}
+.trip-count span{font:400 calc(76px*var(--fs))/.9 var(--fh);color:var(--risk-on-dark);transition:transform .25s}
+.trip-count span.bump{transform:scale(1.25)}
+.trip-asked span{font:400 calc(40px*var(--fs))/1 var(--fh);color:var(--good-on-dark)}
+.trip-count small,.trip-asked small{font:500 calc(14px*var(--fs))/1.3 var(--fb);color:var(--on-dark-2);max-width:14ch}
+.trip-trail{list-style:none;margin:4px 0 0;padding:10px 0 0;border-top:1px solid var(--nav);display:flex;flex-direction:column;gap:6px;min-height:40px}
+.trip-trail li{font:calc(18px*var(--fs)) var(--ft);letter-spacing:.04em;color:var(--on-dark-2)}
+.trip-trail li.scan::before{content:"● ";color:var(--risk-on-dark)}
+.trip-trail li.skip::before{content:"○ ";color:var(--good-on-dark)}
+
+/* steps */
+.trip-steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:0}
+.trip-step{min-height:70vh;display:flex;flex-direction:column;justify-content:center;gap:12px;padding:24px 0 24px 28px;border-left:2px dashed var(--line);opacity:.28;transition:opacity .45s ease}
+.trip-step.on{opacity:1}
+.trip-time{font:calc(22px*var(--fs)) var(--ft);letter-spacing:.06em;color:var(--muted)}
+.trip-step h3{margin:0;font:400 calc(clamp(36px,4.4vw,56px)*var(--fs))/1 var(--fh);text-transform:uppercase;color:var(--ink)}
+.trip-step p{margin:0;font:400 calc(19px*var(--fs))/1.65 var(--fb);color:var(--body);max-width:52ch}
+.trip-step .trip-src{font-size:calc(17px*var(--fs));color:var(--ink);border-left:4px solid var(--risk);padding-left:14px}
+.trip-stamp{align-self:flex-start;font:calc(24px*var(--fs)) var(--ft);letter-spacing:.08em;color:var(--risk);border:2px solid var(--risk);padding:4px 12px;transform:rotate(-3deg) scale(.6);opacity:0;transition:transform .35s cubic-bezier(.34,1.56,.64,1) .15s,opacity .2s .15s}
+.trip-step.on .trip-stamp{transform:rotate(-3deg) scale(1);opacity:1}
+.trip-stamp.alt{color:var(--good);border-color:var(--good)}
+.trip-step:last-child{min-height:60vh}
+
+/* recap */
+.trip-recap{display:grid;grid-template-columns:repeat(3,1fr);background:var(--dark);color:var(--on-dark)}
+.trip-recap-num{display:flex;flex-direction:column;align-items:center;padding:26px 12px;border-right:1px solid var(--nav)}
+.trip-recap-num:last-child{border-right:0}
+.trip-recap-num span{font:400 calc(clamp(56px,7vw,88px)*var(--fs))/1 var(--fh);color:var(--risk-on-dark)}
+.trip-recap-num:nth-child(2) span{color:var(--good-on-dark)}
+.trip-recap-num small{font:500 calc(15px*var(--fs)) var(--fb);color:var(--on-dark-2);text-transform:uppercase;letter-spacing:.08em;text-align:center}
+.trip-mini{font:400 calc(52px*var(--fs))/1 var(--fh);color:var(--risk)}
+.trip-sec strong{font-family:var(--fb)}
+
+@media (max-width:820px){
+  .trip{grid-template-columns:1fr;gap:16px}
+  .trip-hud{top:0;z-index:3;flex-direction:row;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:10px 14px}
+  .trip-hud-icon,.trip-trail,.trip-hud-top{display:none}
+  .trip-hud-place{font-size:18px;min-height:0;flex:1 1 100%}
+  .trip-count span{font-size:44px}.trip-asked span{font-size:28px}
+  .trip-step{min-height:60vh;padding-left:16px}
+}
+@media (prefers-reduced-motion: reduce){.trip-step,.trip-stamp,.trip-count span{transition:none}.trip-rec{animation:none}}
+
+/* Self-contained: these live here (not in styles.css) so only this section changes.
+   --fs is the text-size scale; --risk-on-dark is the bright red that stays readable on --dark. */
+.trip-sec{--fs:1;--risk-on-dark:#FF5A5A}
+/* Takeaway: dark "monitor caption" strip */
+.trip-sec .takeaway{background:var(--dark);color:var(--on-dark);border:0;border-left:6px solid var(--risk);padding:22px 26px;display:flex;flex-direction:column;gap:8px}
+.trip-sec .takeaway .tag{color:var(--risk-on-dark)!important}
+.trip-sec .takeaway .p{margin:0;color:var(--on-dark);font:400 calc(clamp(24px,2.6vw,32px)*var(--fs))/1.25 var(--fh);max-width:40ch}

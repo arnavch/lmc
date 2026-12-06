@@ -1,0 +1,64 @@
+/* ===== s3 Accuracy (Arnav). Uses the site's :root variables only. ===== */
+.acc-head{display:flex;flex-direction:column;gap:14px}
+.acc-h3{margin:0;font:400 calc(30px*var(--fs)) var(--fh);text-transform:uppercase;letter-spacing:.02em;color:var(--ink)}
+.acc-foot{margin:0;font:400 calc(14px*var(--fs))/1.6 var(--fb);color:var(--muted)}
+
+/* 1. readout */
+.acc-readout{background:var(--dark);color:var(--on-dark);border:1px solid var(--dark);box-shadow:0 0 0 6px var(--line-2)}
+.acc-readout-bar{display:flex;gap:16px;align-items:center;padding:10px 20px;border-bottom:1px solid var(--nav);font:calc(20px*var(--fs)) var(--ft);letter-spacing:.08em;color:var(--on-dark-2)}
+.acc-rec{color:var(--risk-bar);animation:blink 1.4s steps(2) infinite}
+.acc-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.acc-stat{display:flex;flex-direction:column;gap:6px;padding:28px 24px;border-right:1px solid var(--nav)}
+.acc-stat:last-child{border-right:0}
+.acc-num{font:400 calc(clamp(72px,9vw,112px)*var(--fs))/.9 var(--fh);color:var(--risk-bar);text-shadow:0 0 18px color-mix(in srgb,var(--risk-bar) 35%,transparent)}
+.acc-num small{font-size:.5em}
+.acc-lbl{font:500 calc(17px*var(--fs))/1.5 var(--fb);color:var(--on-dark);max-width:24ch}
+.acc-readout .acc-foot{padding:14px 20px 18px;border-top:1px solid var(--nav);color:var(--on-dark-2)}
+.acc-readout .cite{color:var(--good-on-dark)}
+
+/* 2. race */
+.acc-race{display:flex;flex-direction:column;gap:16px;padding:24px;background:var(--surface);border:1px solid var(--line)}
+.acc-race-head{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.acc-run{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+.acc-run:disabled{opacity:.6;cursor:default}
+.acc-lane{display:grid;grid-template-columns:130px 1fr 100px;gap:14px;align-items:center}
+.acc-lane-name{font:600 calc(15px*var(--fs)) var(--fb);color:var(--ink)}
+.acc-track{height:28px;background:repeating-linear-gradient(90deg,var(--line-2) 0 2px,transparent 2px 10%);border:1px solid var(--line);position:relative;overflow:hidden}
+.acc-track i{position:absolute;inset:0 auto 0 0;width:0;background:var(--muted)}
+.acc-track i.risk{background:var(--risk-bar)}
+.acc-time{font:calc(28px*var(--fs)) var(--ft);color:var(--ink);text-align:right;white-space:nowrap}
+
+/* 3. cameras */
+.acc-cams-wrap{display:flex;flex-direction:column;gap:14px}
+.acc-cams{display:grid;grid-template-columns:1fr auto 1fr;gap:20px;align-items:stretch}
+.acc-cam{margin:0;display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line)}
+.acc-feed{position:relative;aspect-ratio:16/10;background:var(--line-2);overflow:hidden;display:flex;align-items:flex-end;justify-content:center}
+.acc-feed svg{width:46%;fill:var(--muted)}
+.acc-cam.bad .acc-feed svg{filter:blur(5px) contrast(.55);transform:rotate(-9deg) translateX(6%)}
+.acc-cam.bad .acc-feed{background:var(--neutral)}
+.acc-cam.bad .acc-feed::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(14,26,19,.09) 0 1px,transparent 1px 3px)}
+.acc-cam-id{position:absolute;top:10px;left:12px;font:calc(20px*var(--fs)) var(--ft);letter-spacing:.06em;color:var(--ink);z-index:1}
+.acc-cam figcaption{display:flex;gap:14px;align-items:center;padding:16px 18px;font:400 calc(15px*var(--fs))/1.5 var(--fb);color:var(--body)}
+.acc-cam-num{flex:none;font:400 calc(52px*var(--fs))/1 var(--fh);color:var(--risk);white-space:nowrap}
+.acc-cam-num.good{color:var(--good)}
+.acc-vs{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;max-width:150px}
+.acc-vs span{font:400 calc(56px*var(--fs))/1 var(--fh);color:var(--ink)}
+.acc-vs small{font:400 calc(13px*var(--fs))/1.4 var(--fb);color:var(--muted)}
+.acc-mini{font:400 calc(52px*var(--fs))/1 var(--fh);color:var(--risk)}
+
+@media (max-width: 760px){
+  .acc-cams{grid-template-columns:1fr}
+  .acc-vs{max-width:none;flex-direction:row;gap:12px}
+  .acc-stat{border-right:0;border-bottom:1px solid var(--nav)}
+  .acc-lane{grid-template-columns:96px 1fr 84px}
+}
+@media (prefers-reduced-motion: reduce){.acc-rec{animation:none}}
+.acc strong{font-family:var(--fb)}
+
+/* Self-contained: these live here (not in styles.css) so only this section changes.
+   --fs is the text-size scale; --risk-on-dark is the bright red that stays readable on --dark. */
+.acc{--fs:1;--risk-on-dark:#FF5A5A}
+/* Takeaway: dark "monitor caption" strip */
+.acc .takeaway{background:var(--dark);color:var(--on-dark);border:0;border-left:6px solid var(--risk);padding:22px 26px;display:flex;flex-direction:column;gap:8px}
+.acc .takeaway .tag{color:var(--risk-on-dark)!important}
+.acc .takeaway .p{margin:0;color:var(--on-dark);font:400 calc(clamp(24px,2.6vw,32px)*var(--fs))/1.25 var(--fh);max-width:40ch}
