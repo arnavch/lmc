@@ -297,17 +297,461 @@ Face Value</a><span class="live">● LIVE FEED</span>
 <section id="s5" class="sec" data-x="05" style="background: var(--surface)">
 <div class="wrap" style="gap: 56px">
 <div style="display: flex; flex-direction: column; gap: 16px">
-<span class="tag" style="color: var(--muted)">05 · Public opinion</span>
-<h2 class="h" style="font-size: clamp(32px,4.4vw,52px)">What do people actually think?</h2>
-<p class="p" style="font-size: 19px">The public isn't simply for or against FRT. It depends on where it's used and who is using it.</p>
+<span class="tag" style="color: var(--muted)">05 · Public Trust</span>
+<h2 class="h" style="font-size: clamp(32px,4.4vw,52px)">What happens when the system gets it wrong?</h2>
+<p class="p" style="font-size: 19px">An incorrect facial recognition match is more than just a technical error. It can have serious consequences for innocent individuals, factoring into public trust and acceptance.</p>
 </div>
-<div class="two" style="align-items: flex-start">
-<div style="display: flex; flex-direction: column; gap: 14px">
-<h3 style="margin: 0; font: 700 24px var(--fh)">Trust comes first</h3>
-<p class="p">A study of 704 people across nine FRT scenarios found that trust was the biggest factor in how people felt about the technology (Lai and Rau).</p>
-<p class="p">A national Pew survey found the public is balanced: people see the benefits for solving crimes, but also worry about privacy and tracking (Mesch and Lam).</p>
+<div style="display: flex; flex-direction: column; gap: 16px">
+
+    <h3 style="margin: 0; font: 700 24px var(--fh)">
+        Would you arrest this person?
+    </h3>
+
+    <span class="tag" style="color: var(--muted)">
+        Real-world case · Detroit
+    </span>
+
+    <p class="p">
+        Police investigating a case of theft of watches used facial recognition
+        technology to identify a potential suspect. Is this a valid use?
+    </p>
+
+    <div class="grid">
+
+        <div class="vf" style="color: var(--muted); display: flex; flex-direction: column; gap: 12px">
+            <span class="tag">01 · Surveillance</span>
+
+            <svg width="48" height="48" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <rect x="3" y="5" width="13" height="10" rx="2"/>
+                <path d="M16 8l5-3v10l-5-3M8 15v5M4 20h8"/>
+            </svg>
+
+            <strong>Surveillance footage</strong>
+
+            <p class="p" style="font-size: 15px">
+                A surveillance camera captured the suspect stealing
+                watches from a store.
+            </p>
+        </div>
+
+        <div class="vf" style="color: var(--muted); display: flex; flex-direction: column; gap: 12px">
+            <span class="tag">02 · FRT result</span>
+
+            <svg width="48" height="48" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <path d="M3 8V3h5M16 3h5v5M21 16v5h-5M8 21H3v-5"/>
+                <path d="M9 10h.01M15 10h.01M12 11v3M9 16q3 3 6 0"/>
+            </svg>
+
+            <strong>Potential match</strong>
+
+            <p class="p" style="font-size: 15px">
+                Facial recognition software returned a driver's
+                license photograph as a potential match.
+            </p>
+        </div>
+
+        <div class="vf" style="color: var(--muted); display: flex; flex-direction: column; gap: 12px">
+            <span class="tag">03 · Photo lineup</span>
+
+            <svg width="48" height="48" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <circle cx="12" cy="7" r="3"/>
+                <circle cx="4" cy="9" r="2"/>
+                <circle cx="20" cy="9" r="2"/>
+                <path d="M6 21v-3a6 6 0 0 1 12 0v3M1 19v-3a3 3 0 0 1 4-3M23 19v-3a3 3 0 0 0-4-3"/>
+            </svg>
+
+            <strong>Human identification</strong>
+
+            <p class="p" style="font-size: 15px">
+                A loss-prevention contractor selected the same
+                individual from a photo lineup after reviewing
+                the surveillance footage.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="vf" style="color: var(--muted); display: flex; flex-direction: column; gap: 16px">
+
+        <strong style="font-size: 20px">
+            Is this enough evidence to arrest the individual?
+        </strong>
+
+<div id="ms-case-options" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px">
+    <button type="button" class="btn opt" aria-pressed="false"
+        style="min-height: 56px; font-size: 18px; font-weight: 600">Yes</button>
+
+    <button type="button" class="btn opt" aria-pressed="false"
+        style="min-height: 56px; font-size: 18px; font-weight: 600">No</button>
+
+    <button type="button" class="btn opt" aria-pressed="false"
+        style="min-height: 56px; font-size: 18px; font-weight: 600">Unsure</button>
 </div>
-<div class="vf" style="color: var(--risk); background: var(--risk-tint)"><div style="font: 700 52px var(--fh); color: var(--risk)">67.5%</div><p class="p" style="font-size: 16px">expect FRT to be used to monitor Black neighborhoods more than other neighborhoods</p><span class="cite">Mesch and Lam</span></div>
+
+        <span class="cite">
+            Raise your hand for your answer.
+        </span>
+
+        <button type="button" id="ms-reveal-btn" class="btn"
+            aria-expanded="false" aria-controls="ms-case-outcome">
+            Reveal what happened
+        </button>
+
+    </div>
+
+    <div id="ms-case-outcome" class="vf"
+        style="color: var(--risk); background: var(--risk-tint)" hidden>
+
+        <span class="tag" style="color: var(--risk)">
+            Incorrect identification
+        </span>
+
+        <div style="font: 700 52px var(--fh); color: var(--risk)">
+            30 hours
+        </div>
+
+        <p class="p" style="max-width: none; margin-top: 8px">
+            Robert Williams was wrongfully arrested in January 2020
+            for a crime he did not commit and spent approximately
+            30 hours in detention.
+        </p>
+
+        <p class="p" style="max-width: none; margin-top: 12px">
+            The contractor had not witnessed the theft in person and both 
+            identification attempts relied on the same surveillance footage.
+        </p>
+
+        <p class="p" style="max-width: none; margin-top: 12px">
+            The original investigative report explicitly warned
+            that the facial recognition result was not sufficient
+            grounds for arrest.
+        </p>
+
+        <p style="font-weight: 600; color: var(--ink); margin-top: 16px">
+            A potential match is not proof of guilt.
+        </p>
+
+        <a href="https://www.michiganpublic.org/law/2020-06-24/detroit-police-arrested-a-man-based-on-facial-recognition-but-they-got-it-wrong"
+            target="_blank" rel="noopener noreferrer"
+            style="color: var(--risk)">
+            Read more about the case
+        </a>
+
+        <span class="cite" style="display: block; margin-top: 8px">
+    Cwiek; Michigan State Police
+</span>
+
+    </div>
+<script>
+    const msOptions = document.querySelectorAll("#ms-case-options button");
+
+    msOptions.forEach(button => {
+        button.addEventListener("click", () => {
+            msOptions.forEach(option => {
+                option.setAttribute("aria-pressed", "false");
+                option.style.background = "";
+                option.style.color = "";
+            });
+
+            button.setAttribute("aria-pressed", "true");
+            button.style.background = "var(--good)";
+            button.style.color = "var(--on-accent)";
+        });
+    });
+
+    const msRevealButton = document.getElementById("ms-reveal-btn");
+    const msOutcome = document.getElementById("ms-case-outcome");
+
+    msRevealButton.addEventListener("click", () => {
+        msOutcome.hidden = !msOutcome.hidden;
+
+        msRevealButton.textContent = msOutcome.hidden
+            ? "Reveal what happened"
+            : "Hide outcome";
+
+        msRevealButton.setAttribute("aria-expanded", String(!msOutcome.hidden));
+    });
+</script>
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px">
+
+    <h3 style="margin: 0; font: 700 24px var(--fh)">
+        The human cost of misidentification
+    </h3>
+
+    <p class="p">
+        The consequences of an incorrect facial recognition match
+        can extend beyond the initial investigation.
+    </p>
+
+    <div class="grid">
+
+        <div class="vf" style="color: var(--risk); display: flex; flex-direction: column; gap: 12px">
+
+            <span class="tag">01</span>
+
+            <svg width="48" height="48" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <path d="M3 8V3h5M16 3h5v5M21 16v5h-5M8 21H3v-5"/>
+                <circle cx="12" cy="9" r="3"/>
+                <path d="M7 18v-2a5 5 0 0 1 10 0v2"/>
+            </svg>
+
+            <strong>Misidentification</strong>
+
+            <p class="p" style="font-size: 15px">
+                An innocent individual is incorrectly associated
+                with a crime.
+            </p>
+
+        </div>
+
+        <div class="vf" style="color: var(--risk); display: flex; flex-direction: column; gap: 12px">
+
+            <span class="tag">02</span>
+
+            <svg width="48" height="48" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                <rect x="6" y="6" width="5" height="5"/>
+                <path d="M14 6h4M14 9h4M6 14h12M6 17h12"/>
+            </svg>
+
+            <strong>Public exposure</strong>
+
+            <p class="p" style="font-size: 15px">
+                News outlets may spread the incorrect
+                identification to the public.
+            </p>
+
+        </div>
+
+        <div class="vf" style="color: var(--risk); display: flex; flex-direction: column; gap: 12px">
+
+            <span class="tag">03</span>
+
+            <svg width="48" height="48" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <path d="M12 2L3 6v6c0 5 9 10 9 10s9-5 9-10V6z"/>
+                <path d="M12 7v6"/>
+                <circle cx="12" cy="17" r=".5"/>
+            </svg>
+
+            <strong>Real-world harm</strong>
+
+            <p class="p" style="font-size: 15px">
+                The individual may face harassment,
+                violence or retaliation.
+            </p>
+
+        </div>
+
+    </div>
+
+    <span class="cite">González et al.</span>
+
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px">
+
+    <h3 style="margin: 0; font: 700 24px var(--fh)">
+        The public recognizes both sides
+    </h3>
+
+    <p class="p">
+        Despite recognizing the potential safety benefits of facial
+        recognition, many Americans remain concerned about its
+        consequences.
+    </p>
+
+    <div class="vf" style="color: var(--muted); display: flex; flex-direction: column; gap: 16px">
+
+    <strong style="font-size: 20px; color: var(--ink)">
+        Is widespread police use of facial recognition a good or bad idea for society?
+    </strong>
+
+    <div class="two" style="align-items: center">
+
+        <div style="display: flex; justify-content: center">
+
+            <div role="img"
+                aria-label="46 percent good idea, 27 percent bad idea, 27 percent unsure"
+                style="
+                    width: 100%;
+                    max-width: 260px;
+                    aspect-ratio: 1;
+                    border-radius: 50%;
+                    background: conic-gradient(
+                        var(--good) 0% 46%,
+                        var(--risk) 46% 73%,
+                        var(--muted) 73% 100%
+                    );
+                ">
+            </div>
+
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 20px">
+
+            <div style="display: flex; align-items: center; gap: 12px">
+
+                <div style="width: 16px; height: 16px; background: var(--good)"></div>
+
+                <div>
+                    <div style="font: 700 36px var(--fh); color: var(--good)">
+                        46%
+                    </div>
+                    <span class="p">Good idea</span>
+                </div>
+
+            </div>
+
+            <div style="display: flex; align-items: center; gap: 12px">
+
+                <div style="width: 16px; height: 16px; background: var(--risk)"></div>
+
+                <div>
+                    <div style="font: 700 36px var(--fh); color: var(--risk)">
+                        27%
+                    </div>
+                    <span class="p">Bad idea</span>
+                </div>
+
+            </div>
+
+            <div style="display: flex; align-items: center; gap: 12px">
+
+                <div style="width: 16px; height: 16px; background: var(--muted)"></div>
+
+                <div>
+                    <div style="font: 700 36px var(--fh); color: var(--muted)">
+                        27%
+                    </div>
+                    <span class="p">Unsure</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <span class="cite">Rainie et al. (Pew Research Center, 2022)</span>
+
+</div>
+
+    <div class="vf" style="color: var(--risk); display: flex; flex-direction: column; gap: 24px">
+
+        <div style="display: flex; flex-direction: column; gap: 10px">
+            <strong style="font-size: 20px; color: var(--ink)">
+    Specific public concerns
+</strong>
+            <div style="font: 700 52px var(--fh); color: var(--risk)">
+                67.5%
+            </div>
+
+            <p class="p" style="font-size: 16px; max-width: none">
+                Expect Black neighborhoods to be monitored more
+                frequently than other neighborhoods.
+            </p>
+
+            <div style="height: 14px; background: var(--line-2); border-radius: 4px; overflow: hidden">
+                <div style="width: 67.5%; height: 100%; background: var(--risk)"></div>
+            </div>
+
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 10px">
+
+            <div style="font: 700 52px var(--fh); color: var(--risk)">
+                70.2%
+            </div>
+
+            <p class="p" style="font-size: 16px; max-width: none">
+                Are concerned that police could continuously
+                track people's locations.
+            </p>
+
+            <div style="height: 14px; background: var(--line-2); border-radius: 4px; overflow: hidden">
+                <div style="width: 70.2%; height: 100%; background: var(--risk)"></div>
+            </div>
+
+        </div>
+
+        <span class="cite">
+            Mesch and Lam · Survey of 5,307 U.S. residents
+        </span>
+
+    </div>
+
+</div>
+
+
+<div style="display: flex; flex-direction: column; gap: 16px">
+
+    <h3 style="margin: 0; font: 700 24px var(--fh)">
+        Trust comes first
+    </h3>
+
+    <div class="vf" style="color: var(--good); display: flex; flex-direction: column; gap: 16px">
+
+        <div class="two" style="align-items: flex-start">
+
+            <div>
+                <div style="font: 700 52px var(--fh); color: var(--good)">
+                    704
+                </div>
+
+                <p class="p" style="font-size: 16px">
+                    Valid survey responses
+                </p>
+            </div>
+
+            <div>
+                <div style="font: 700 52px var(--fh); color: var(--good)">
+                    9/9
+                </div>
+
+                <p class="p" style="font-size: 16px">
+                    Scenarios where trust was a stronger predictor
+                    of attitudes than familiarity
+                </p>
+            </div>
+
+        </div>
+
+        <div style="border-top: 1px solid var(--line); padding-top: 16px">
+
+            <span class="tag" style="color: var(--good)">
+                Key finding
+            </span>
+
+            <p class="p" style="margin-top: 8px; font-weight: 600; color: var(--ink); max-width: none">
+                Being familiar with facial recognition is not enough.
+                People who trust the technology tend to have more
+                positive attitudes toward its use.
+            </p>
+
+        </div>
+
+        <span class="cite">Lai and Rau (2021), pp. 5–8</span>
+
+    </div>
+
 </div>
 <div style="display: flex; flex-direction: column; gap: 16px">
 <h3 style="margin: 0; font: 700 24px var(--fh)">Would you accept it here?</h3>
@@ -416,10 +860,29 @@ Face Value</a><span class="live">● LIVE FEED</span>
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px">
 <p style="margin: 0; padding-left: 2em; text-indent: -2em; overflow-wrap: anywhere; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">Cook, Cynthia M., et al. "Demographic Effects in Facial Recognition and Their Dependence on Image Acquisition: An Evaluation of Eleven Commercial Systems." <em>IEEE Transactions on Biometrics, Behavior, and Identity Science</em>, vol. 1, no. 1, 2019, pp. 32-41. <a href="https://doi.org/10.1109/TBIOM.2019.2897801" style="color: var(--good-on-dark)">https://doi.org/10.1109/TBIOM.2019.2897801</a>.</p>
+<p style="margin: 0; padding-left: 2em; text-indent: -2em; overflow-wrap: anywhere; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">
+    Cwiek, Sarah. "Detroit Police Arrested a Man Based on Facial Recognition. But They Got It Wrong."
+    <em>Michigan Public</em>, 24 June 2020.
+    <a href="https://www.michiganpublic.org/law/2020-06-24/detroit-police-arrested-a-man-based-on-facial-recognition-but-they-got-it-wrong"
+        style="color: var(--good-on-dark)">www.michiganpublic.org/law/2020-06-24/detroit-police-arrested-a-man-based-on-facial-recognition-but-they-got-it-wrong</a>.
+</p>
 <p style="margin: 0; padding-left: 2em; text-indent: -2em; overflow-wrap: anywhere; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">González, Natalia Menéndez, et al. "'Face the Facts': Examining the Use of Facial Recognition Technology by News Outlets through Human Rights Lenses." <em>Computer Law and Security Review</em>, July 2026, <a href="https://www.sciencedirect.com/science/article/pii/S2212473X26000532" style="color: var(--good-on-dark)">www.sciencedirect.com/science/article/pii/S2212473X26000532</a>. Accessed 7 Oct. 2026.</p>
 <p style="margin: 0; padding-left: 2em; text-indent: -2em; overflow-wrap: anywhere; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">Lai, Xiaojun, and Pei-Luen Patrick Rau. "Has Facial Recognition Technology Been Misused? A Public Perception Model of Facial Recognition Scenarios." <em>Computers in Human Behavior</em>, vol. 124, 2021, article 106894. <a href="https://doi.org/10.1016/j.chb.2021.106894" style="color: var(--good-on-dark)">https://doi.org/10.1016/j.chb.2021.106894</a>.</p>
 <p style="margin: 0; padding-left: 2em; text-indent: -2em; overflow-wrap: anywhere; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">Mesch, Gustavo, and Inbal Lam. "Public Perceptions about the Police's Use of Facial Recognition Technologies." <em>AI and Society</em>, vol. 40, no. 5, 2025, pp. 3869-3879. <a href="https://doi.org/10.1007/s00146-024-02158-w" style="color: var(--good-on-dark)">https://doi.org/10.1007/s00146-024-02158-w</a>.</p>
+<p style="margin: 0; padding-left: 2em; text-indent: -2em; overflow-wrap: anywhere; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">
+    Michigan State Police. <em>Investigative Lead Report.</em>
+    11 Mar. 2019.
+    <em>Williams v. City of Detroit</em>, American Civil Liberties Union.
+    <a href="https://www.aclu.org/cases/williams-v-city-of-detroit-face-recognition-false-arrest"
+        style="color: var(--good-on-dark)">www.aclu.org/cases/williams-v-city-of-detroit-face-recognition-false-arrest</a>.
+</p>
 <p style="margin: 0; padding-left: 2em; text-indent: -2em; overflow-wrap: anywhere; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">Murray, Daragh. "Facial Recognition and the End of Human Rights as We Know Them?" <em>Netherlands Quarterly of Human Rights</em>, vol. 42, no. 2, 2024, pp. 145-152. <a href="https://doi.org/10.1177/09240519241253061" style="color: var(--good-on-dark)">https://doi.org/10.1177/09240519241253061</a>.</p>
+<p style="margin: 0; padding-left: 2em; text-indent: -2em; overflow-wrap: anywhere; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">
+    Rainie, Lee, et al. "Public More Likely to See Facial Recognition Use by Police as Good, Rather Than Bad for Society."
+    <em>Pew Research Center</em>, 17 Mar. 2022.
+    <a href="https://www.pewresearch.org/internet/2022/03/17/public-more-likely-to-see-facial-recognition-use-by-police-as-good-rather-than-bad-for-society/"
+        style="color: var(--good-on-dark)">www.pewresearch.org/internet/2022/03/17/public-more-likely-to-see-facial-recognition-use-by-police-as-good-rather-than-bad-for-society/</a>.
+</p>
 <p style="margin: 0; padding-left: 2em; text-indent: -2em; overflow-wrap: anywhere; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">Roundtree, A. K. "Ethics and Facial Recognition Technology: An Integrative Review." <em>2021 3rd World Symposium on Artificial Intelligence (WSAI)</em>, IEEE, 2021, pp. 10-19. <a href="https://doi.org/10.1109/WSAI51899.2021.9486382" style="color: var(--good-on-dark)">https://doi.org/10.1109/WSAI51899.2021.9486382</a>.</p>
 <p style="margin: 0; padding-left: 2em; text-indent: -2em; overflow-wrap: anywhere; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">Shukri, Ahmad Asnawi Ahmad, and Lokman Mohd Fadzil. "Evil and Fear Detection Using Facial Recognition Algorithms for Crime Prevention - A Survey." <em>International Journal of Electrical and Electronics Engineering</em>, vol. 11, no. 5, 2024, pp. 85-101. <a href="https://doi.org/10.14445/23488379/IJEEE-V11I5P109" style="color: var(--good-on-dark)">https://doi.org/10.14445/23488379/IJEEE-V11I5P109</a>.</p>
 <p style="margin: 0; padding-left: 2em; text-indent: -2em; overflow-wrap: anywhere; font: 400 14px/1.7 var(--fb); color: var(--on-dark-2)">Thumma, C., et al. "Ethical Considerations in AI-Driven Surveillance Systems." <em>2025 3rd International Conference on Computational Intelligence and Network Systems (CINS)</em>, IEEE, 2025, pp. 1-6. <a href="https://doi.org/10.1109/CINS67018.2025.11412167" style="color: var(--good-on-dark)">https://doi.org/10.1109/CINS67018.2025.11412167</a>.</p>
