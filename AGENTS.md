@@ -47,6 +47,7 @@ Snap scrolling is off: `useSnapScrolling` is `false` near the top of `app.js`. S
 - In-text citations look like `(Cook et al.)` or `(Mesch and Lam)`. Use "and", never "&".
 - Points that Roundtree's review quotes from other articles are credited as "Sources in Roundtree's review".
 - These figures haven't been checked against the original articles: 74.7%, 79.5% and 67.5% (Mesch and Lam), and 704 participants across nine scenarios (Lai and Rau).
+- Section 03 camera comparison shows ≈15% and ≈20%, which are our estimates from Cook's raw score differences (0.12, 0.16) assuming a typical score of about 0.8. Keep the 'Estimates…' caption with them.
 - Green means benefits/for, red means risks/against, gray means neutral.
 
 ## Conventions
