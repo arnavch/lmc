@@ -29,6 +29,7 @@
 .ve-final-poll-title{margin:0;font:clamp(26px,3vw,36px)/1.15 var(--fh);color:var(--on-good);text-shadow:none}
 .ve-final-poll-question{color:var(--on-good);font-size:clamp(26px,3vw,42px);line-height:1.25;font-weight:500;max-width:980px}
 .ve-hand-raise-note{color:var(--on-good);font-size:clamp(18px,1.8vw,24px)}
-/* looks like the old poll buttons, but it's display only */
+/* clickable for the presenter, but nothing is saved */
 .ve-answer-choices{list-style:none;margin:4px 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
-.ve-answer-choices li{display:inline-flex;align-items:center;min-height:60px;padding:0 20px;border:2px solid var(--on-good);border-radius:var(--r-btn);color:var(--on-good);font:600 clamp(20px,1.8vw,26px) var(--fb)}
+.ve-answer-choices button{display:inline-flex;align-items:center;min-height:60px;padding:0 20px;border:2px solid var(--on-good);border-radius:var(--r-btn);background:transparent;color:var(--on-good);font:600 clamp(20px,1.8vw,26px) var(--fb);cursor:pointer}
+.ve-answer-choices .ve-answer-selected{background:var(--on-good);color:var(--good)}

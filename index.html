@@ -946,11 +946,11 @@ Face Value</a><span class="live">● LIVE FEED</span>
 <div class="ve-bar-row"><div class="ve-bar-label"><span>Public transit</span><span class="ve-text-muted">60.4%</span></div><div class="ve-bar-track" aria-hidden="true"><div class="ve-bar-fill ve-bar-transit"></div></div></div>
 <div class="ve-bar-row"><div class="ve-bar-label"><span>Smart city monitoring</span><span class="ve-text-muted">58.2%</span></div><div class="ve-bar-track" aria-hidden="true"><div class="ve-bar-fill ve-bar-smart-city"></div></div></div>
 <div class="ve-bar-row"><div class="ve-bar-label"><span>Retail / shops</span><span class="ve-text-muted">45.0%</span></div><div class="ve-bar-track" aria-hidden="true"><div class="ve-bar-fill ve-bar-retail"></div></div></div>
-<p class="p ve-score-note">Each score combines privacy risk, bias and gaps in the law. For police: privacy 85, bias 78, legal gaps 70.</p>
+<p class="p ve-score-note">The scores are a combination of scores for privacy risks, bias issues, and regulatory gaps in the law. For police: privacy 85, bias 78, legal gaps 70.</p>
 <span class="cite">Source: Thumma et al., 2025</span>
 </figure>
 <div class="grid">
-<div class="vf ve-lesson-card"><p class="p">Decisions about facial recognition should be transparent and human-centered.</p><span class="cite">Roundtree, 2021</span></div>
+<div class="vf ve-lesson-card"><p class="p">We should ensure that decisions about FRT are as transparent and centered around humans as possible.</p><span class="cite">Roundtree, 2021</span></div>
 <div class="vf ve-lesson-card"><p class="p">Rules should match the specific use.</p><span class="cite">Thumma et al., 2025</span></div>
 </div>
 <div class="ve-takeaway"><span class="tag ve-text-muted">Takeaway</span><p class="ve-final-answer">Use facial recognition sparingly, in specific situations, with strong rules.</p></div>
@@ -971,18 +971,39 @@ Face Value</a><span class="live">● LIVE FEED</span>
 <div class="wrap ve-centered">
 <h3 class="ve-final-poll-title">Now that you've seen both sides…</h3>
 <p class="p ve-final-poll-question">Do the safety benefits of FRT justify using it in public spaces?</p>
-<ul class="ve-answer-choices" aria-label="Answer choices">
-<li>Strongly agree</li>
-<li>Agree</li>
-<li>Unsure</li>
-<li>Disagree</li>
-<li>Strongly disagree</li>
-</ul>
+<div class="ve-answer-choices" role="group" aria-label="Answer choices">
+<button type="button" aria-pressed="false">Strongly agree</button>
+<button type="button" aria-pressed="false">Agree</button>
+<button type="button" aria-pressed="false">Unsure</button>
+<button type="button" aria-pressed="false">Disagree</button>
+<button type="button" aria-pressed="false">Strongly disagree</button>
+</div>
 <p class="cite ve-hand-raise-note">Raise your hand for your answer.</p>
 </div>
 </div>
 <!-- app.js still looks for these ids from the old results chart, so they stay here, hidden -->
 <div hidden><span id="compare"></span><div id="results"><div id="res-before"></div><div id="res-after"></div></div><span id="results-note"></span></div>
+<script>
+(function () {
+  var finalPollSection = document.getElementById('s7');
+  var answerButtons = finalPollSection.querySelectorAll('.ve-answer-choices button');
+
+  function selectAnswer(clickedButton) {
+    for (var buttonIndex = 0; buttonIndex < answerButtons.length; buttonIndex++) {
+      answerButtons[buttonIndex].classList.remove('ve-answer-selected');
+      answerButtons[buttonIndex].setAttribute('aria-pressed', 'false');
+    }
+    clickedButton.classList.add('ve-answer-selected');
+    clickedButton.setAttribute('aria-pressed', 'true');
+  }
+
+  for (var index = 0; index < answerButtons.length; index++) {
+    answerButtons[index].addEventListener('click', function () {
+      selectAnswer(this);
+    });
+  }
+})();
+</script>
 </section>
 <a class="band" href="#s8"><span class="tag" style="color: var(--good-on-dark)">Switching feed</span><span style="font: 700 clamp(20px,2.4vw,26px) var(--fh); color: var(--on-dark)">08 · Sources</span><svg width="22" height="22" viewBox="0 0 16 16" fill="none" style="stroke: var(--good-on-dark)" stroke-width="2" aria-hidden="true"><path d="M8 2v11M3 8l5 5 5-5"/></svg></a>
 
